@@ -10,7 +10,7 @@ export
 # ─────────────────────────────────────────────
 #  DEFAULT
 # ─────────────────────────────────────────────
- 
+ cd inception
 all: setup up
  
 # ─────────────────────────────────────────────
@@ -21,7 +21,7 @@ setup:
 	@echo "[*] Setting up data directories..."
 	@sudo mkdir -p $(DATA_PATH)/wordpress
 	@sudo mkdir -p $(DATA_PATH)/mariadb
-	@sudo chown -R $(USER):$(USER) $(DATA_PATH)
+# 	@sudo chown -R $(USER):$(USER) $(DATA_PATH)
 	@sudo chmod -R 755 $(DATA_PATH)
 	@echo "[+] Data directories ready at $(DATA_PATH)"
  

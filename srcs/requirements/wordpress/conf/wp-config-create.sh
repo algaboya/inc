@@ -36,8 +36,6 @@ define('FS_METHOD','direct');
 define('WP_DEBUG', true);
 define('WP_DEBUG_LOG', true);
 define('WP_DEBUG_DISPLAY', true);
-define( 'WP_REDIS_HOST', 'redis' );
-define( 'WP_REDIS_PORT', 6379 );
 define( 'WP_REDIS_TIMEOUT', 1 );
 define( 'WP_REDIS_READ_TIMEOUT', 1 );
 define( 'WP_REDIS_DATABASE', 0 );
@@ -46,7 +44,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 require_once ABSPATH . 'wp-settings.php';
 EOF
-    chmod 640 /var/www/wp-config.php
+    chmod 644 /var/www/wp-config.php
 fi
 
 if [ ! -x /usr/local/bin/wp ]; then
